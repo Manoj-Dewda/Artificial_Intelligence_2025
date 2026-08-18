@@ -1,4 +1,4 @@
-# 🧠 Artificial Intelligence 2025
+# Artificial Intelligence 2025
 
 **A structured, living knowledge base from the AI 2025 course at Sitare University — lecture notes, algorithms, assignments, and resources, organized so anyone can learn from them.**
 
@@ -9,13 +9,13 @@
 
 ---
 
-## 👋 About This Repo
+## About This Repo
 
 This isn't just a folder of PDFs — it's a running notebook of the AI 2025 journey: lecture notes, worked algorithms, assignments, and the occasional "aha!" moment, kept organized topic-by-topic so it's actually useful to revisit (or to anyone studying the same material).
 
 If you're in the course, self-studying, or just curious about AI — everything here is free to use.
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [What's Inside](#-whats-inside)
 - [Repository Structure](#-repository-structure)
@@ -28,17 +28,17 @@ If you're in the course, self-studying, or just curious about AI — everything 
 - [License](#-license)
 - [Connect](#-connect)
 
-## 🌱 What's Inside
+## What's Inside
 
 | | |
 |---|---|
-| 🗺️ **Course Roadmap** | Where the course is heading, organized week by week |
-| 📓 **Lecture Notes** | Personal takeaways, diagrams, and explanations from class |
-| 💻 **From-Scratch Implementations** | Working Python for the core algorithms — BFS, A*, minimax, regression, Naïve Bayes, k-means |
-| ✍️ **Assignments & Challenges** | Coursework and self-set problems |
-| 🔗 **Resources** | Links, readings, and tools worth bookmarking |
+| **Course Roadmap** | Where the course is heading, organized week by week |
+| **Lecture Notes** | Personal takeaways, diagrams, and explanations from class |
+| **From-Scratch Implementations** | Working Python for the core algorithms — BFS, A*, minimax, regression, Naïve Bayes, k-means |
+| **Assignments & Challenges** | Coursework and self-set problems |
+| **Resources** | Links, readings, and tools worth bookmarking |
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```
 Artificial_Intelligence_2025/
@@ -83,7 +83,7 @@ Artificial_Intelligence_2025/
 
 > Renaming to lowercase-with-hyphens and grouping by topic makes files easier to link to, search, and reference from the README — see the reorganization guide for the exact commands.
 
-## 📚 Topics Covered
+## Topics Covered
 
 ### Foundations
 | Topic | Notes |
@@ -124,7 +124,7 @@ Artificial_Intelligence_2025/
 |---|---|
 | Assignment 1 | [`assignments/assignment-1.pdf`](assignments/assignment-1.pdf) |
 
-## 💻 Running the Code
+## Running the Code
 
 Every algorithm in the tables above marked with a `.py` link is implemented **from scratch** — no scikit-learn, no black boxes. Each one runs standalone and prints its own demo.
 
@@ -145,14 +145,14 @@ Each `code/` folder has its own README explaining the algorithm, sample output, 
 
 **Verified correctness:** the implementations check themselves where possible — gradient-descent linear regression is compared against the closed-form normal equation, minimax self-plays to a forced draw, and k-means recovers known cluster centers.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3.8+-3776AB?logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
 
 Deliberately minimal — Python 3.8+ and NumPy. The point of these implementations is to show the mathematics working, not to wrap a library call.
 
-## ✅ Progress Tracker
+## Progress Tracker
 
 **Notes**
 
@@ -176,7 +176,7 @@ Deliberately minimal — Python 3.8+ and NumPy. The point of these implementatio
 
 *(Updated as the semester progresses.)*
 
-## 🤝 Want to Contribute?
+## Want to Contribute?
 
 1. Fork the repo
 2. Add your notes, fixes, or a solved assignment variant
@@ -185,17 +185,17 @@ Deliberately minimal — Python 3.8+ and NumPy. The point of these implementatio
 
 Got a question, a correction, or a cool discovery? Open an [issue](../../issues) — learning is better together.
 
-## 🫶 Credits
+## Credits
 
 Built while taking the AI 2025 course. Grateful to the course instructor — most of the material here is adapted from the guidance and original curriculum of the **Sitare University AI Course**.
 
 Reuse or share anything here freely — no attribution required, though it's always appreciated.
 
-## 📄 License
+## License
 
 This repository is licensed under [CC BY 4.0](LICENSE) — you're free to share and adapt the material, even commercially, with attribution appreciated but not required.
 
-## 📬 Connect
+## Connect
 
 Questions, ideas, or feedback? Open an issue or reach out directly.
 
