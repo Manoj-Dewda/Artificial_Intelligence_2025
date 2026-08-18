@@ -1,0 +1,35 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment / secrets
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Data / model artifacts (uncomment if you start committing large files)
+# *.csv
+# *.h5
+# *.pkl
+# *.pt
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
